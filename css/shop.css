@@ -1,0 +1,108 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header{
+    padding:10px;
+ 
+    width: 100%;
+    
+  
+  
+  
+
+    
+}
+.select__header{
+    margin-bottom: 10px;
+}
+
+
+
+
+.footer{
+    padding: 50px 0;
+    width: 100%;
+    background-color: black;
+    margin-top: 100px;
+}
+.foter{
+  padding-bottom: 150px;
+  border-bottom: 2px solid white;
+  gap: 20px;
+}
+
+.col-footer{
+    padding: 50px;
+    padding-left: 200px;
+}
+.main-footer{
+    margin-left: 220px;
+}
+.d{
+    border-bottom: 2px solid white;
+   
+    display: flex;
+}
+.container1{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+.img__gard{
+    padding: 15px;
+    background-color: aliceblue;
+    
+}
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width:768px){
+   .header1{
+    display: none;
+   }
+}
+@media only screen and (max-width:768px){
+   .header{
+   width: 100%;
+   }
+}
+@media only screen and (max-width:992px){
+   .main__card{
+     width: 100%;
+  
+   }
+}
+@media only screen and (max-width:992px){
+   .servis_card{
+     width: 100%;
+     text-align: center;
+     margin-bottom: 50px;
+  
+   }
+   
+}
+@media only screen and (max-width:992px){
+    .servises{
+        margin-top: 600px;
+    }
+}
+@media only screen and (max-width:768px){
+    .servises{
+        margin-top: 800px;
+    }
+
+}
+@media only screen and (max-width:768px){
+    .container1{
+         max-width: 768px;
+         margin: 0 auto;
+    }
+}

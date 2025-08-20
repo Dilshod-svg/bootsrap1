@@ -1,0 +1,148 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header{
+    padding:10px;
+ 
+    width: 100%;
+    
+  
+  
+  
+
+    
+}
+.select__header{
+    margin-bottom: 10px;
+}
+.container1{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+.product__text{
+    margin: 40px;
+}
+.main-card__text{
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+    border: 1px;
+    padding: 5px;
+
+}
+.main-card__text:hover{
+    color: red;
+    font-size: 22px;
+}
+
+
+
+
+
+.product__card img{
+    width: 95%;
+    border-radius: 5px;
+    border-bottom: 4px red solid;
+}
+.product__card{
+    border: 1px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px 0 rgb(55, 54, 54);
+    text-align: center;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+
+
+
+.footer{
+    padding: 50px 0;
+    width: 100%;
+    background-color: black;
+    margin-top: 100px;
+}
+.foter{
+  padding-bottom: 150px;
+  border-bottom: 2px solid white;
+  gap: 20px;
+}
+
+.col-footer{
+    padding: 50px;
+    padding-left: 200px;
+}
+.main-footer{
+    margin-left: 220px;
+}
+.d{
+    border-bottom: 2px solid white;
+   
+    display: flex;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width:768px){
+   .header1{
+    display: none;
+   }
+}
+@media only screen and (max-width:768px){
+   .header{
+   width: 100%;
+   }
+}
+@media only screen and (max-width:992px){
+   .main__card{
+     width: 100%;
+  
+   }
+}
+@media only screen and (max-width:992px){
+   .servis_card{
+     width: 100%;
+     text-align: center;
+     margin-bottom: 50px;
+  
+   }
+   
+}
+@media only screen and (max-width:992px){
+    .servises{
+        margin-top: 600px;
+    }
+}
+@media only screen and (max-width:768px){
+    .servises{
+        margin-top: 800px;
+    }
+
+}
+@media only screen and (max-width:768px){
+    .container1{
+         max-width: 768px;
+         margin: 0 auto;
+    }
+}
+
+@media only screen and (max-width:992px) {
+    .product__card{
+        width: 70%;
+        margin: 0 auto;
+      
+      
+        
+    }
+    
+}
